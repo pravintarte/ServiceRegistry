@@ -1,0 +1,11 @@
+target/
+out/
+.idea/
+.vscode/
+.git/
+.gitignore
+*.iml
+*.log
+.DS_Store
+Dockerfile
+docker-compose.yml

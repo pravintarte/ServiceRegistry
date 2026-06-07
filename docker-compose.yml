@@ -1,0 +1,11 @@
+services:
+  service-registry:
+    build:
+      context: .
+    image: service-registry:latest
+    container_name: service-registry
+    ports:
+      - "8761:8761"
+    environment:
+      SERVER_PORT: 8761
+      EUREKA_INSTANCE_HOSTNAME: service-registry
